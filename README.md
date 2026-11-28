@@ -89,3 +89,25 @@ The native project files are included for reference and can be opened using comp
 ---
 
 **Domain:** Industrial Automation | PLC Programming | Process Control
+
+
+## Project Visualisation
+
+### 1. Three-Tank System Simulation – Factory I/O
+
+The simulation represents water transfer from a source sump to an intermediate tank and subsequently to an overhead tank.
+
+![Three-Tank Factory I/O Simulation](Documentation/Images/factory-io-three-tank.png)
+
+### 2. Control Logic Implementation – Control I/O
+
+The control logic coordinates tank-level conditions and pump operation through programmed function blocks.
+
+![Control I/O Logic Diagram](Documentation/Images/control-io-logic.png)
+
+## Demonstration
+
+Watch the recorded simulation:
+
+[Three-Tank Level Control – Demo](Demo/three-tank-demo.mp4)
+
