@@ -67,30 +67,6 @@ Three-Tank-Level-Control/
 └── README.md
 ```
 
-## Simulation Demonstration
-
-A recorded demonstration of the three-tank simulation is available in the `Demo` folder.
-
-[View Simulation Demonstration](Demo/three-tank-demo.mp4)
-
-## Future Improvements
-
-- Implement and validate the complete PLC control sequence.
-- Extend fault detection and safety monitoring.
-- Analyse system response under different operating conditions.
-- Explore real-time hardware integration.
-
-## Project Status
-
-Simulation and control logic developed and documented using Factory I/O and Control I/O.
-
-The native project files are included for reference and can be opened using compatible Windows installations.
-
----
-
-**Domain:** Industrial Automation | PLC Programming | Process Control
-
-
 ## Project Visualisation
 
 ### 1. Three-Tank System Simulation – Factory I/O
@@ -110,4 +86,23 @@ The control logic coordinates tank-level conditions and pump operation through p
 Watch the recorded simulation:
 
 [Three-Tank Level Control – Demo](Demo/three-tank-demo.mp4)
+
+## Future Improvements
+
+- Implement and validate the complete PLC control sequence.
+- Extend fault detection and safety monitoring.
+- Analyse system response under different operating conditions.
+- Explore real-time hardware integration.
+
+## Project Status
+
+Simulation and control logic developed and documented using Factory I/O and Control I/O.
+
+The native project files are included for reference and can be opened using compatible Windows installations.
+
+---
+
+**Domain:** Industrial Automation | PLC Programming | Process Control
+
+
 
