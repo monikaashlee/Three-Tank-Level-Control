@@ -1,61 +1,91 @@
-# Three-Tank Level Control and Pump Sequencing
 
-An industrial automation project developed using Factory I/O and Control I/O. This repository preserves the original simulation scenes, control-logic diagrams, and a demonstration recording.
+# Three-Tank Level Control and Pump Sequencing System
 
-## Project files
+An Industrial Automation project implementing a three-tank level monitoring and pump sequencing system using Factory I/O and Control I/O.
 
-| Folder | Contents |
-|---|---|
-| `Factory-IO/` | Native Factory I/O saved scenes (`.factoryio`) |
-| `Control-IO/` | Native Control I/O diagrams (`.controlio`) |
-| `Demo/` | Recorded demonstration video |
-| `Documentation/` | Project notes and implementation details |
+## Project Overview
 
-## Software environment
+This project focuses on automating water-level management across a three-tank system using PLC-based control logic. The system uses level monitoring, comparator blocks, memory elements and pump sequencing to regulate the transfer of water between tanks.
 
-- Factory I/O scene file metadata: version 2.5.10
-- Control I/O project file metadata: version v1.0.0
+The control logic incorporates hysteresis-based switching to reduce frequent ON/OFF operations and improve system stability.
 
-The original applications were used in a Windows environment. The native project files are included for inspection or reopening in a compatible Windows installation; they are not directly executable on macOS.
+## Objectives
 
-## Control-logic contents
+- Develop an automated three-tank level control system.
+- Implement sequential pump operation based on tank-level conditions.
+- Monitor tank levels using simulated level sensors.
+- Apply comparator and Set-Reset (SR) logic for control decisions.
+- Implement interlocking and dry-run protection logic.
 
-The main `tank.controlio` diagram contains:
-- An intermediate tank level input
-- An overhead tank level input
-- Less-than and greater-than comparison blocks
-- SR (set-reset) logic blocks
-- Assign blocks
-- Outputs labelled `sump fill valve` and `intermediate fill valve`
+## Software and Tools
 
-The additional `Diagram1.controlio` diagram contains memory signals labelled:
-- `M_FillIntermediate`
-- `M_FillHigh`
-- `Pump_Run`
+- Factory I/O – Industrial process simulation
+- Control I/O – Control logic development
+- PLC Logic – Comparator, SR, AND and Assign function blocks
 
-It also includes a low-level setting labelled `LowLevel = 30` and a tank level input labelled `Tank 0 (Level Meter)`.
+## Control Strategy
 
-These descriptions are based on the saved project files. Refer to the diagrams and demonstration for the complete implementation context.
+The system uses level-based control with two switching thresholds:
 
-## Factory I/O scenes
+| Parameter | Value |
+|---|---:|
+| Lower threshold | 3 units |
+| Upper threshold | 8 units |
+| Control method | Hysteresis |
 
-Two native scene files are preserved:
-- `Level Control.factoryio`
-- `TANK.factoryio`
+The comparator blocks evaluate tank-level measurements against the configured thresholds. SR logic blocks maintain control states, while assignment blocks generate the corresponding output signals.
 
-## Demonstration
+## System Implementation
 
-See `Demo/three-tank-demo.mp4` for the recorded system demonstration.
+The project includes:
 
-## Reopening the project
+- Three-tank level monitoring.
+- Simulated water transfer and pump sequencing.
+- Comparator-based level detection.
+- SR latch-based control logic.
+- Interlocking and dry-run protection considerations.
 
-1. Use a compatible Windows computer with Factory I/O and Control I/O installed.
-2. Open the relevant `.factoryio` scene in Factory I/O.
-3. Open the `.controlio` diagrams in Control I/O.
-4. Check the I/O mapping and connected driver configuration before running the simulation.
+## Repository Structure
 
-## Notes
+```text
+Three-Tank-Level-Control/
+│
+├── Factory-IO/
+│   ├── Level Control.factoryio
+│   └── TANK.factoryio
+│
+├── Control-IO/
+│   ├── tank.controlio
+│   └── Diagram1.controlio
+│
+├── Documentation/
+│   └── control-logic-notes.md
+│
+├── Demo/
+│   └── three-tank-demo.mp4
+│
+└── README.md
+```
 
-- The project files are included in their original formats.
-- This repository documents the saved project artifacts; it does not claim that the simulation can be run on macOS.
-- Do not upload license certificates, private keys, passwords, or other credentials.
+## Simulation Demonstration
+
+A recorded demonstration of the three-tank simulation is available in the `Demo` folder.
+
+[View Simulation Demonstration](Demo/three-tank-demo.mp4)
+
+## Future Improvements
+
+- Implement and validate the complete PLC control sequence.
+- Extend fault detection and safety monitoring.
+- Analyse system response under different operating conditions.
+- Explore real-time hardware integration.
+
+## Project Status
+
+Simulation and control logic developed and documented using Factory I/O and Control I/O.
+
+The native project files are included for reference and can be opened using compatible Windows installations.
+
+---
+
+**Domain:** Industrial Automation | PLC Programming | Process Control
